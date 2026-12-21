@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buku Kecil untuk Abang</title>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh; min-height: 100dvh; overflow: hidden;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+    background: #bcd8c1; color: #4a2b3a; font-family: Nunito, sans-serif;
+  }
+  .buku {
+    position: relative; width: min(88vw, 380px); height: min(76vh, 560px);
+    perspective: 1600px; touch-action: pan-y;
+  }
+  .halaman {
+    position: absolute; inset: 0; overflow-y: auto;
+    display: flex; flex-direction: column; align-items: center; gap: 16px;
+    padding: 28px 28px 20px 36px; text-align: center;
+    background: #fffaf3; border-radius: 6px 22px 22px 6px;
+    border-left: 12px solid #d9607e; box-shadow: 4px 6px 0 #e9a3b4;
+    transform-origin: left center; backface-visibility: hidden;
+    transition: transform .9s ease, visibility .9s;
+  }
+  .halaman > :first-child { margin-top: auto; }
+  .halaman > :last-child { margin-bottom: auto; }
+  .halaman.dibalik { transform: rotateY(-180deg); visibility: hidden; }
+  h1, h2 { font-family: Gaegu, cursive; color: #b83b5e; line-height: 1.1; }
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 2rem; }
+  p { line-height: 1.7; }
+  .foto {
+    width: 200px; height: 240px; flex-shrink: 0; overflow: hidden;
+    border-radius: 100px 100px 20px 20px; border: 6px solid #f4b6c2; background: #fde4e9;
+    display: flex; align-items: center; justify-content: center; font-size: 4rem;
+  }
+  .foto img { width: 100%; height: 100%; object-fit: cover; }
+  .tulip { font-size: 2.6rem; }
+  nav { display: flex; align-items: center; gap: 16px; }
+  button {
+    font: 700 1rem Nunito, sans-serif; cursor: pointer; border: 0; border-radius: 30px;
+    padding: 11px 20px; background: #b83b5e; color: #fff;
+  }
+  button:disabled { opacity: .35; cursor: default; }
+  button:focus-visible { outline: 3px solid #4a2b3a; outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { .halaman { transition: none; } }
+</style>
+</head>
+<body>
+
+<main class="buku">
+  <section class="halaman">
+    <div class="foto">
+      <img src="foto/fotoabang.jpeg" alt="Foto Cowo Maul" onerror="this.parentElement.textContent='🌷'">
+    </div>
+    <h1>Halo sayangkuu 🌷</h1>
+    <p>Ada buku online kecil buat abang. Geser yaa~</p>
+  </section>
+
+  <section class="halaman">
+    <div class="tulip">🎀</div>
+    <h2>Kenalin, nama adek Asmaulia tapi lebih suka dipanggil adek dan sayangku hehe<br>(pacar abang)</h2>
+    <p>eum adek sebenernya princess yang sedang menyamar jadi anak Teknik Industri yang kadang sibuk sama tugas, tapi tetap nyempatin mikirin abang XIXIXI.</p>
+    <p>Hobi: ngangenin abang.<br>Jabatan: pacar kesayangan (tidak bisa diganti).</p>
+  </section>
+
+  <section class="halaman">
+    <div class="tulip">🚭</div>
+    <h2>Pengingat dari adek</h2>
+    <p>Abang sayang, rokoknya jangan banyak-banyak yaa. Adek mau abang sehat terus, napasnya panjang, dan nemenin adek lama-lama.</p>
+    <p>Pelan-pelan dikurangi, adek dukung 🤍</p>
+  </section>
+
+  <section class="halaman">
+    <div class="tulip">🌱</div>
+    <h2>Semangat, abang!</h2>
+    <p>Kalau hari ini capek, istirahat dulu, jangan menyerah. Tulip juga butuh waktu buat mekar.</p>
+    <p>Abang sudah berusaha sejauh ini, dan adek bangga. Jalani satu-satu yaa, adek ada di sini. dirumah sedang bobo dan berdoa buat cintanya hehe.</p>
+  </section>
+
+  <section class="halaman">
+    <div class="tulip">🤲</div>
+    <h2>Doa untuk abang dari adek</h2>
+    <p>Ya Allah, jagalah abang di mana pun abang berada. Berikan abang kesehatan, hati yang tenang, rezeki yang halal, dan mudahkan segala urusan abang.</p>
+    <p>Semoga apa yang abang cita-citakan tercapai. Aamiin.</p>
+    <p>اَللهُمَّ اِنَّا نَسْئَلُكَ سَلاَمَةً فِى الدِّيْنِ وَعَافِيَةً فِى الْجَسَدِ وَزِيَادَةً فِى الْعِلْمِ وَبَرَكَةً فِى الرِّزْقِ وَتَوْبَةً قَبْلَ الْمَوْتِ وَرَحْمَةً عِنْدَ الْمَوْتِ وَمَغْفِرَةً بَعْدَ الْمَوْتِ. اَللهُمَّ هَوِّنْ عَلَيْنَا فِىْ سَكَرَاتِ الْمَوْتِ وَالنَّجَاةَ مِنَ النَّارِ وَالْعَفْوَ عِنْدَ الْحِسَابِ.</p>
+  </section>
+
+  <section class="halaman">
+    <div class="tulip">🌷🌷🌷</div>
+    <h2>Sudah sampai halaman terakhir</h2>
+    <p>Bukunya selesai, tapi sayangnya adek belum. Makasih sudah baca sampai habis.</p>
+    <p><b>I love you, abang 🤍</b></p>
+  </section>
+</main>
+
+<nav>
+  <button id="mundur">Kembali</button>
+  <span id="nomor" aria-live="polite"></span>
+  <button id="lanjut">Lanjut</button>
+</nav>
+
+<script>
+  const halaman = [...document.querySelectorAll('.halaman')];
+  const buku = document.querySelector('.buku');
+  const mundur = document.getElementById('mundur');
+  const lanjut = document.getElementById('lanjut');
+  let posisi = 0;
+
+  function tampil(tujuan) {
+    posisi = Math.max(0, Math.min(tujuan, halaman.length - 1));
+    halaman.forEach((h, i) => {
+      h.style.zIndex = halaman.length - i;
+      h.classList.toggle('dibalik', i < posisi);
+      h.inert = i !== posisi;
+    });
+    document.getElementById('nomor').textContent = `${posisi + 1} / ${halaman.length}`;
+    mundur.disabled = posisi === 0;
+    lanjut.disabled = posisi === halaman.length - 1;
+  }
+
+  mundur.onclick = () => tampil(posisi - 1);
+  lanjut.onclick = () => tampil(posisi + 1);
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') tampil(posisi + 1);
+    if (e.key === 'ArrowLeft') tampil(posisi - 1);
+  });
+
+  // geser pakai jari atau mouse
+  let awalX = null;
+  buku.addEventListener('pointerdown', e => awalX = e.clientX);
+  buku.addEventListener('dragstart', e => e.preventDefault());
+  window.addEventListener('pointerup', e => {
+    if (awalX === null) return;
+    const jarak = e.clientX - awalX;
+    if (Math.abs(jarak) > 50) tampil(posisi + (jarak < 0 ? 1 : -1));
+    awalX = null;
+  });
+  window.addEventListener('pointercancel', () => awalX = null);
+
+  tampil(0);
+</script>
+</body>
+</html>
